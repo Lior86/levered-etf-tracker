@@ -69,9 +69,9 @@ current_weights = calculate_current_weights(current_prices)
 
 if alerts:
     for alert in alerts:
-        st.markdown(f'<div style="background-color:#450a0a;border:1px solid #dc2626;border-radius:8px;padding:12px;margin:8px 0;">🚨 {alert}</div>', unsafe_allow_html=True)
+        st.markdown(f'<div style="background-color:#450a0a;color:#ffffff;border:1px solid #dc2626;border-radius:8px;padding:12px;margin:8px 0;">🚨 {alert}</div>', unsafe_allow_html=True)
 else:
-    st.markdown('<div style="background-color:#052e16;border:1px solid #16a34a;border-radius:8px;padding:12px;">✅ All positions within risk thresholds</div>', unsafe_allow_html=True)
+    st.markdown('<div style="background-color:#052e16;border:1px solid #16a34a;color:#ffffff;border-radius:8px;padding:12px;">✅ All positions within risk thresholds</div>', unsafe_allow_html=True)
 
 if rebalance_needed:
     st.warning("🔄 Rebalancing required — drift threshold exceeded on one or more positions")
